@@ -38,7 +38,7 @@ if [ "$INSTALL_DEPS" == "true" ]; then
     # Install Packer if not present
     if ! command -v packer &> /dev/null; then
         echo "Installing Packer..."
-        PACKER_VERSION="1.10.0"
+        PACKER_VERSION="1.16.3"
 
         # Detect architecture
         ARCH=$(uname -m)
